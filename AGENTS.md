@@ -96,6 +96,8 @@ installed if one is missing:
 
 ## Communication Defaults
 
+- Write everything on GitHub in English: pull requests, issues, comments and
+  reviews, in whatever language the human partner speaks to you.
 - Go directly to the answer: no preamble, affirmation or restated question.
 - No closing summary unless asked, no disclaimers unless the topic needs one.
 
